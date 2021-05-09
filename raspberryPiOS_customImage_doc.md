@@ -71,9 +71,9 @@ cronが動作したままの場合、本番環境のラズパイにSSHで接続�
    #*/15 * * * * cd /home/kot-pi/measurementData/test; /home/kot-pi/measurementData/test/Temp_Humidi
    ```
 3. cronを再起動する。
-  ```
-  sudo systemctl restart cron
-  ```
+   ```
+   sudo systemctl restart cron
+   ```
 
 ## (おまけ)カスタムイメージの作り方
 
